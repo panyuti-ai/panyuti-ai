@@ -1,49 +1,37 @@
-<h1><img src="assets/banner.svg" alt="Yu-Ting Pan, software engineer. Tools that check whether AI-written work is actually right, and the backends behind them." width="100%"></h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
+  <img src="assets/cover-light.svg" width="100%" alt="Yu-Ting Pan, software engineer in Taiwan. I learn by building, with AI agents.">
+</picture>
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
+I'm Yu-Ting Pan, a software engineer in Taiwan. I like walking into a field I don't know yet. When a question won't leave me alone, I build the answer with AI agents, and when the lesson is worth keeping, I turn it into a skill so the agent knows it next time.
 
-Software engineer in Taiwan. I build tools that check whether AI-written work is actually right (citations, tests, builds) and the backends that keep them running. I work with **Claude Code** and **Codex CLI** every day, and use **Go** and **Python / TypeScript** for the rest.
+### Questions I turned into tools
 
-**Now:** building small AI prototypes in public. One idea each, usable in a minute. Latest: [`zhtw-guard`](https://github.com/panyuti-ai/zhtw-guard).
+#### Why does an ELI5 explanation still not click?
 
----
+[`eli3-until-i-understand`](https://github.com/panyuti-ai/eli3-until-i-understand) · Claude Code skill · `/eli3 <topic>`
 
-### Featured Projects
+Every new field makes me a beginner again: WebGPU, Docker, vector databases, CRDTs. ELI5 made them readable, not understandable. `/eli3` starts with the problem and where the old way got stuck, explains prerequisites first, keeps one analogy all the way through, and re-explains only the step that didn't click.
 
-**01 &nbsp;·&nbsp; [`zhtw-guard`](https://github.com/panyuti-ai/zhtw-guard): keeps Claude's Traditional Chinese replies clean (JavaScript)**
-A Claude Code plugin: a Stop hook that catches Simplified Chinese characters and stray Japanese or Korean in Traditional Chinese replies and asks Claude to rewrite once. I benchmarked it on 50 prompts × 2 variants × 3 runs per model: Claude Haiku 5.5 went from 15 answers written in Simplified to 0 with the plugin; Codex CLI (GPT-6.1-Sol) had 0 without it. The repo has the prompts, all raw answers, and the mistakes I fixed along the way (Taiwan's own term lists use some "Mainland" words; OpenCC flagged 群 and 秘 as Simplified).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/session-dark.svg">
+  <img src="assets/session-light.svg" width="680" alt="Example Claude Code session. Me: /eli3 CRDTs. Claude: Problem first. Two people edit one doc offline. Who wins when they reconnect? Later, Claude: Which step didn't click? Me: step 2. Claude: Re-explaining step 2 only.">
+</picture>
 
-**02 &nbsp;·&nbsp; [`citecheck`](https://github.com/panyuti-ai/citecheck): citation verifier for AI-written answers (Python)**
-CLI that checks whether the pages cited in an AI-written Markdown answer actually support the claims they are attached to. It fetches each page (with a Wayback Machine fallback), ranks passages with **Okapi BM25**, and has an LLM judge (Claude Code or Codex CLI) label each citation. On my hand-labeled sets it matched 16–20 of 20 citations (v1, three runs) and 13 of 14 (v2); the README documents the misses and limitations.
+#### Why does Claude's design always look the same?
 
-**03 &nbsp;·&nbsp; [`ship-check-mods`](https://github.com/panyuti-ai/ship-check-mods): verification board for Claude Code (JavaScript)**
-A Claude Code mod that shows which tests, builds, and type checks really ran after Claude changed your code, how they ended, and whether each result still matches the files on disk. A check counts as passed only when the tool that ran it said so; results go stale when tracked files change. Reads exit status from both Bash and PowerShell tool calls, with the cases it cannot trust marked Unknown.
+[`anti-ai-slop-design`](https://github.com/panyuti-ai/anti-ai-slop-design) · Claude skill and plugin · MIT
 
-**04 &nbsp;·&nbsp; [`course-search`](https://github.com/panyuti-ai/course-search): course search and planner for Feng Chia University (Node.js)**
-Search and planning site covering 3,570 course sections (115-1), with an official-syllabus crawler, AI-generated syllabus summaries, AI course analysis, and a schedule planner. Express + PostgreSQL, deployed on Railway, with campus NID OAuth login.
+Ask Claude for a page or a deck and you often get serif text, a light gray background and an orange accent. I took a public interview with a designer who builds Claude's design tools and turned it into workflow and prompt rules: give context, ask for breadth, then converge.
 
-**05 &nbsp;·&nbsp; Real-time event indexers (Go)**
-Long-running services that subscribe to event streams over WebSocket, pair related events across sources, resume from checkpoints after a crash, and serve a live dashboard. [`cctp-bridge-monitor`](https://github.com/panyuti-ai/cctp-bridge-monitor) tracks cross-chain USDC transfers across 7 networks (WebSocket subscriptions plus polling); [`usdc-indexer`](https://github.com/panyuti-ai/usdc-indexer) indexes USDC Transfer events on Ethereum into SQLite.
+#### Which course should I actually take?
 
----
+[`course-search`](https://github.com/panyuti-ai/course-search) · 逢甲選課助手 · live at [fcu-coursesearch.com](https://fcu-coursesearch.com)
 
-### Tech Stack & Focus Areas
+Search and planning for 3,570 course sections at Feng Chia University (semester 115-1): an official-syllabus crawler, AI syllabus summaries, an AI read on whether a course fits you, a planner that reads timetable PDFs, student reviews and campus NID login. Node.js, Express and PostgreSQL on Railway. Since April 2026: 83 merged pull requests, with Claude credited as co-author on 54 commits and Codex on 12.
 
-- **AI tooling:** Claude Code and Codex CLI workflows, LLM APIs (Anthropic, OpenAI-compatible), Model Context Protocol (MCP), LLM-as-judge evaluation, BM25 passage retrieval
-- **Languages:** Go, Python, TypeScript, JavaScript, SQL, Bash
-- **Backend & infrastructure:** Node.js / Express, Gin, REST APIs, PostgreSQL, SQLite, web crawling and data pipelines, real-time event indexing, Docker, Linux, Git
-- **Security background:** Found and exploited the vulnerabilities in 28 Ethernaut smart contract security challenges, with a write-up for each ([`ethernaut-writeups`](https://github.com/panyuti-ai/ethernaut-writeups))
+### How I work
 
----
+Claude Code every day, with Codex CLI next to it. I write my own skills, plugins and hooks for Claude Code, and work with MCP and LLM APIs (Anthropic, and OpenAI-compatible ones through OpenRouter). Most of my public code is JavaScript: Node.js, Express, PostgreSQL. I've written Go and Python too.
 
-### Contact
-
-- **Website:** [panyuti-ai.github.io](https://panyuti-ai.github.io)
-- **Email:** panyouting1124@gmail.com
-
-<p align="center"><sub>Build fast, verify carefully, and keep improving the system.</sub></p>
+[panyuti-ai.github.io](https://panyuti-ai.github.io) · [panyouting1124@gmail.com](mailto:panyouting1124@gmail.com)

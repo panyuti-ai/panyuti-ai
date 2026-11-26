@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="712" viewBox="0 0 1200 712" role="img" aria-labelledby="title desc">
+  <title id="title">Example session: /eli3 CRDTs in Claude Code</title>
+  <desc id="desc">An example Claude Code session laid out as a printed transcript. Me: /eli3 CRDTs. Claude: Problem first. Two people edit one doc offline. Who wins when they reconnect? Later, Claude: Which step didn't click? Me: step 2. Claude: Re-explaining step 2 only.</desc>
+  <defs>
+    <clipPath id="inside"><rect x="6" y="6" width="1174" height="694"/></clipPath>
+    <style>
+      .sans { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+      .label { font-size: 40px; font-weight: 800; fill: #a8a296; }
+      .say { font-size: 40px; font-weight: 700; letter-spacing: -0.5px; fill: #f5f0e6; }
+      .cmd { font-size: 48px; font-weight: 700; fill: #f5f0e6; }
+    </style>
+  </defs>
+
+  <rect x="14" y="14" width="1186" height="698" fill="#5b5750"/>
+  <rect x="3" y="3" width="1180" height="700" fill="#111111" stroke="#f5f0e6" stroke-width="6"/>
+
+  <g clip-path="url(#inside)">
+    <text class="sans" x="640" y="470" font-size="260" font-weight="900" letter-spacing="-10" fill="#f5f0e6" fill-opacity="0.06">CRDTs</text>
+  </g>
+
+  <text class="sans" x="48" y="70" font-size="40" font-weight="800" letter-spacing="1" fill="#f5f0e6">ME &#215; CLAUDE CODE</text>
+  <text class="mono" x="1138" y="70" font-size="40" text-anchor="end" fill="#a8a296">example session</text>
+  <rect x="3" y="98" width="1180" height="6" fill="#f5f0e6"/>
+
+  <text class="sans label" x="48" y="190">ME</text>
+  <text class="mono cmd" x="250" y="190">&gt;</text>
+  <text class="mono cmd" x="292" y="190">/eli3</text>
+  <rect x="459" y="146" width="168" height="60" fill="#e8401f"/>
+  <text class="mono cmd" x="469" y="190" style="fill:#111111">CRDTs</text>
+
+  <rect x="48" y="230" width="1090" height="3" fill="#f5f0e6"/>
+
+  <text class="sans label" x="48" y="300">CLAUDE</text>
+  <text class="sans say" x="292" y="300">Problem first.</text>
+  <rect x="292" y="312" width="280" height="7" fill="#e8401f"/>
+  <text class="sans say" x="292" y="366">Two people edit one doc offline.</text>
+  <text class="sans say" x="292" y="420">Who wins when they reconnect?</text>
+
+  <circle cx="300" cy="464" r="5" fill="#a8a296"/>
+  <circle cx="322" cy="464" r="5" fill="#a8a296"/>
+  <circle cx="344" cy="464" r="5" fill="#a8a296"/>
+
+  <text class="sans label" x="48" y="526">CLAUDE</text>
+  <text class="sans say" x="292" y="526">Which step didn&#8217;t click?</text>
+
+  <text class="sans label" x="48" y="594">ME</text>
+  <text class="mono cmd" x="250" y="594">&gt;</text>
+  <text class="mono cmd" x="292" y="594">step 2</text>
+
+  <text class="sans label" x="48" y="660">CLAUDE</text>
+  <text class="sans say" x="292" y="660">Re-explaining step 2 only.</text>
+</svg>
