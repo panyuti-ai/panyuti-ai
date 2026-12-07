@@ -13,6 +13,10 @@
 
 I like walking into a field I don't know yet. When a question won't leave me alone, I build the answer with AI agents, and when the lesson is worth keeping, I turn it into a skill so the agent knows it next time.
 
+### Fixes merged upstream
+
+- [`srl-labs/containerlab`](https://github.com/srl-labs/containerlab) (★3k) — Why does cancelling a deploy sometimes leave the cleanup hanging forever? A send to delete workers that had already stopped. [#3669, merged](https://github.com/srl-labs/containerlab/pull/3669)
+
 ### Questions I turned into tools
 
 **For Claude Code**
