@@ -1,8 +1,11 @@
 <!--
-  How this page stays short as repos pile up:
-  - Each repo gets one line in its group, newest first: `repo` — the question it answers.
-  - The full story belongs in that repo's own README, not here.
-  - When a group passes 6 lines, move its oldest lines into a <details> block at the end of that group.
+  How this page stays short as things pile up:
+  - Now: what is moving this month. A lowercase category, then ﹂ lines, at most 3 facts per item, each one checkable from a link.
+  - Tools I built: one card per repo, newest first: the question it answers, one line of what it is, one badge for its kind.
+    Past 6 cards, move the oldest into a <details> block under the table.
+  - How I work: one row per topic. Numbers come from a GitHub search on the day you edit, not from memory.
+  - No star badges, streak stats or view counts unless they help a reader decide something.
+  - Colors come from the cover: #f5f0e6 paper for badge labels (shields switches to dark text on it), #e8401f accent. The accent only marks a tool's kind.
   - Pin the 4 to 6 repos you most want people to see. GitHub shows pins as cards right below this README.
 -->
 
@@ -11,26 +14,91 @@
   <img src="assets/cover-light.svg" width="100%" alt="Yu-Ting Pan, software engineer in Taiwan. I learn by building, with AI agents.">
 </picture>
 
-I like walking into a field I don't know yet. When a question won't leave me alone, I build the answer with AI agents, and when the lesson is worth keeping, I turn it into a skill so the agent knows it next time.
+<p align="center"><sub><em>
+I like walking into a field I don't know yet.<br />
+When a question won't leave me alone, I build the answer with AI agents.<br />
+When the lesson is worth keeping, I turn it into a skill so the agent knows it next time.
+</em></sub></p>
 
-### Fixes merged upstream
+**[panyuti-ai.github.io →](https://panyuti-ai.github.io)**
 
-- [`srl-labs/containerlab`](https://github.com/srl-labs/containerlab) (★3k) — Why does cancelling a deploy sometimes leave the cleanup hanging forever? A send to delete workers that had already stopped. [#3669, merged](https://github.com/srl-labs/containerlab/pull/3669)
+---
 
-### Questions I turned into tools
+## Now
 
-**For Claude Code**
+open source<br>
+﹂**Fix merged into [srl-labs/containerlab](https://github.com/srl-labs/containerlab)** (★3k) · [#3669](https://github.com/srl-labs/containerlab/pull/3669)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
+﹂**Bug report on [openconfig/kne](https://github.com/openconfig/kne)** · [#828](https://github.com/openconfig/kne/issues/828)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂`kne delete` blamed a missing topology when the API server was down<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂fix and test written, waiting on the maintainers<br>
+﹂**Offered a lemming codelab for KNE** · [#357](https://github.com/openconfig/kne/issues/357#issuecomment-7451629300)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂ran the full flow twice from scratch: deploy, gNMI, BGP up, teardown
 
-- [`heist-crew`](https://github.com/panyuti-ai/heist-crew) — Am I asking AI for too little?
-- [`eli3-until-i-understand`](https://github.com/panyuti-ai/eli3-until-i-understand) — Why does an ELI5 explanation still not click?
-- [`anti-ai-slop-design`](https://github.com/panyuti-ai/anti-ai-slop-design) — Why does Claude's design always look the same?
+building<br>
+﹂**[course-search](https://github.com/panyuti-ai/course-search)**: course planner for Feng Chia University · [fcu-coursesearch.com](https://fcu-coursesearch.com)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂3,570 sections, a syllabus crawler, AI summaries<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂85 merged pull requests since April 2026
 
-**On the web**
+---
 
-- [`course-search`](https://github.com/panyuti-ai/course-search) — Which course should I actually take? 逢甲選課助手, live at [fcu-coursesearch.com](https://fcu-coursesearch.com)
+## Tools I built
 
-### How I work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/panyuti-ai/heist-crew"><b>heist-crew</b></a><br />
+      <sub><em>Am I asking AI for too little?</em><br />Turns a request into a more ambitious one, asks before running it, then has an independent judge agent grade the result.</sub><br />
+      <img src="https://img.shields.io/static/v1?style=flat-square&label=claude%20code&message=plugin&labelColor=f5f0e6&color=e8401f" alt="Claude Code plugin" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/panyuti-ai/eli3-until-i-understand"><b>eli3-until-i-understand</b></a><br />
+      <sub><em>Why does an ELI5 explanation still not click?</em><br />Keeps explaining until the logic clicks, not just until the words get simpler.</sub><br />
+      <img src="https://img.shields.io/static/v1?style=flat-square&label=claude&message=skill&labelColor=f5f0e6&color=e8401f" alt="Claude skill" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/panyuti-ai/anti-ai-slop-design"><b>anti-ai-slop-design</b></a><br />
+      <sub><em>Why does Claude's design always look the same?</em><br />Workflow and prompting rules for non-generic UI, slide and motion design.</sub><br />
+      <img src="https://img.shields.io/static/v1?style=flat-square&label=claude&message=skill&labelColor=f5f0e6&color=e8401f" alt="Claude skill" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/panyuti-ai/course-search"><b>course-search</b></a><br />
+      <sub><em>Which course should I actually take?</em><br />逢甲選課助手. Search, planner and AI syllabus summaries, live at <a href="https://fcu-coursesearch.com">fcu-coursesearch.com</a>.</sub><br />
+      <img src="https://img.shields.io/static/v1?style=flat-square&label=web&message=live%20app&labelColor=f5f0e6&color=e8401f" alt="Live web app" />
+    </td>
+  </tr>
+</table>
 
-Claude Code every day, with Codex CLI next to it. I write my own skills, plugins and hooks, and work with MCP and LLM APIs (Anthropic, and OpenAI-compatible ones through OpenRouter). My biggest build, the course planner above, has 83 merged pull requests since April 2026, with Claude credited as co-author on 54 commits and Codex on 12. Most of my public code is JavaScript (Node.js, Express, PostgreSQL); I've written Go and Python too.
+---
 
-[panyuti-ai.github.io](https://panyuti-ai.github.io) · [panyouting1124@gmail.com](mailto:panyouting1124@gmail.com)
+## How I work
+
+<table>
+  <tr>
+    <td valign="top"><b>Every day</b></td>
+    <td>Claude Code, with Codex CLI next to it</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>I write</b></td>
+    <td>my own skills, plugins and hooks, and work with MCP and LLM APIs (Anthropic, and OpenAI-compatible ones through OpenRouter)</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Credit</b></td>
+    <td>in course-search, Claude is credited as co-author on 56 commits and Codex on 12</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Languages</b></td>
+    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the containerlab fix; Python</td>
+  </tr>
+</table>
+
+---
+
+<p align="center">
+  <a href="https://panyuti-ai.github.io">panyuti-ai.github.io</a> ·
+  <a href="mailto:panyouting1124@gmail.com">panyouting1124@gmail.com</a>
+</p>
