@@ -31,9 +31,13 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
-﹂**Bug report on [openconfig/kne](https://github.com/openconfig/kne)** · [#828](https://github.com/openconfig/kne/issues/828)<br>
+﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#829](https://github.com/openconfig/kne/pull/829)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂a failed health-check watch always blamed the wrong object type<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂now returns the real cause, still checkable with `errors.Is`, and stops its watches<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂6 new test cases, approved and merged the same day<br>
+﹂**Fix in review on [openconfig/kne](https://github.com/openconfig/kne)** · [#830](https://github.com/openconfig/kne/pull/830) for [#828](https://github.com/openconfig/kne/issues/828)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂`kne delete` blamed a missing topology when the API server was down<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂fix and test written, waiting on the maintainers<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂all checks pass, waiting for approval<br>
 ﹂**Offered a lemming codelab for KNE** · [#357](https://github.com/openconfig/kne/issues/357#issuecomment-7451629300)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂ran the full flow twice from scratch: deploy, gNMI, BGP up, teardown
 
@@ -92,7 +96,7 @@ building<br>
   </tr>
   <tr>
     <td valign="top"><b>Languages</b></td>
-    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the containerlab fix; Python</td>
+    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the containerlab and KNE fixes; Python</td>
   </tr>
 </table>
 
