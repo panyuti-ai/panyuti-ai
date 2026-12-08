@@ -6,6 +6,8 @@
   - How I work: one row per topic. Numbers come from a GitHub search on the day you edit, not from memory.
   - No star badges, streak stats or view counts unless they help a reader decide something.
   - Colors come from the cover: #f5f0e6 paper for badge labels (shields switches to dark text on it), #e8401f accent. The accent only marks a tool's kind.
+  - One exception: #8250df, GitHub's merged purple, marks a merged pull request in Now and means nothing else. In-review items get no badge.
+    The badge's logo is the Octicons git-merge icon (MIT License, (c) GitHub, Inc.), the same one panyuti-ai.github.io uses.
   - Pin the 4 to 6 repos you most want people to see. GitHub shows pins as cards right below this README.
 -->
 
@@ -27,11 +29,11 @@ When the lesson is worth keeping, I turn it into a skill so the agent knows it n
 ## Now
 
 open source<br>
-﹂**Fix merged into [srl-labs/containerlab](https://github.com/srl-labs/containerlab)** (★3k) · [#3669](https://github.com/srl-labs/containerlab/pull/3669)<br>
+﹂**Fix merged into [srl-labs/containerlab](https://github.com/srl-labs/containerlab)** (★3k) · [#3669](https://github.com/srl-labs/containerlab/pull/3669) <a href="https://github.com/srl-labs/containerlab/pull/3669"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&labelColor=8250df&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTUuNDUgNS4xNTRBNC4yNSA0LjI1IDAgMCAwIDkuMjUgNy41aDEuMzc4YTIuMjUxIDIuMjUxIDAgMSAxIDAgMS41SDkuMjVBNS43MzQgNS43MzQgMCAwIDEgNSA3LjEyM3YzLjUwNWEyLjI1IDIuMjUgMCAxIDEtMS41IDBWNS4zNzJhMi4yNSAyLjI1IDAgMSAxIDEuOTUtLjIxOFpNNC4yNSAxMy41YS43NS43NSAwIDEgMCAwLTEuNS43NS43NSAwIDAgMCAwIDEuNVptOC41LTQuNWEuNzUuNzUgMCAxIDAgMC0xLjUuNzUuNzUgMCAwIDAgMCAxLjVaTTUgMy4yNWEuNzUuNzUgMCAxIDAgMCAuMDA1VjMuMjVaIi8+PC9zdmc+" alt="Merged: pull request #3669" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
-﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#829](https://github.com/openconfig/kne/pull/829)<br>
+﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&labelColor=8250df&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTUuNDUgNS4xNTRBNC4yNSA0LjI1IDAgMCAwIDkuMjUgNy41aDEuMzc4YTIuMjUxIDIuMjUxIDAgMSAxIDAgMS41SDkuMjVBNS43MzQgNS43MzQgMCAwIDEgNSA3LjEyM3YzLjUwNWEyLjI1IDIuMjUgMCAxIDEtMS41IDBWNS4zNzJhMi4yNSAyLjI1IDAgMSAxIDEuOTUtLjIxOFpNNC4yNSAxMy41YS43NS43NSAwIDEgMCAwLTEuNS43NS43NSAwIDAgMCAwIDEuNVptOC41LTQuNWEuNzUuNzUgMCAxIDAgMC0xLjUuNzUuNzUgMCAwIDAgMCAxLjVaTTUgMy4yNWEuNzUuNzUgMCAxIDAgMCAuMDA1VjMuMjVaIi8+PC9zdmc+" alt="Merged: pull request #829" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a failed health-check watch always blamed the wrong object type<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂now returns the real cause, still checkable with `errors.Is`, and stops its watches<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂6 new test cases, approved and merged the same day<br>
