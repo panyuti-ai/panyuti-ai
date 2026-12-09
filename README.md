@@ -29,6 +29,13 @@ When the lesson is worth keeping, I turn it into a skill so the agent knows it n
 ## Now
 
 open source<br>
+﹂**Fix merged into [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset)** · [#1429](https://github.com/kubernetes-sigs/jobset/pull/1429) <a href="https://github.com/kubernetes-sigs/jobset/pull/1429"><img src="assets/merged.svg" alt="Merged: pull request #1429" /></a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂when a failure policy action failed, the controller panicked instead of returning the error<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a printf-style call to logr, which reads extra arguments as key/value pairs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂a unit test with the development-mode logger fails without the fix and passes with it<br>
+﹂**Fix in review on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** · [#144732](https://github.com/kubernetes/kubernetes/pull/144732)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂PodNodeSelector answered a missing namespace with a 500 instead of a 404<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cause: every lookup error was replaced with "does not exist", so NotFound was never detected<br>
 ﹂**Fix merged into [srl-labs/containerlab](https://github.com/srl-labs/containerlab)** (★3k) · [#3669](https://github.com/srl-labs/containerlab/pull/3669) <a href="https://github.com/srl-labs/containerlab/pull/3669"><img src="assets/merged.svg" alt="Merged: pull request #3669" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
@@ -37,9 +44,9 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a failed health-check watch always blamed the wrong object type<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂now returns the real cause, still checkable with `errors.Is`, and stops its watches<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂6 new test cases, approved and merged the same day<br>
-﹂**Fix in review on [openconfig/kne](https://github.com/openconfig/kne)** · [#830](https://github.com/openconfig/kne/pull/830) for [#828](https://github.com/openconfig/kne/issues/828)<br>
+﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#830](https://github.com/openconfig/kne/pull/830) for [#828](https://github.com/openconfig/kne/issues/828) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂`kne delete` blamed a missing topology when the API server was down<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂all checks pass, waiting for approval<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂now reports the real lookup error, with a regression test<br>
 ﹂**Offered a lemming codelab for KNE** · [#357](https://github.com/openconfig/kne/issues/357#issuecomment-7451629300)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂ran the full flow twice from scratch: deploy, gNMI, BGP up, teardown
 
@@ -98,7 +105,7 @@ building<br>
   </tr>
   <tr>
     <td valign="top"><b>Languages</b></td>
-    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the containerlab and KNE fixes; Python</td>
+    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the JobSet, Kubernetes, containerlab and KNE fixes; Python</td>
   </tr>
 </table>
 
