@@ -46,9 +46,7 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂6 new test cases, approved and merged the same day<br>
 ﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#830](https://github.com/openconfig/kne/pull/830) for [#828](https://github.com/openconfig/kne/issues/828) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂`kne delete` blamed a missing topology when the API server was down<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂now reports the real lookup error, with a regression test<br>
-﹂**Offered a lemming codelab for KNE** · [#357](https://github.com/openconfig/kne/issues/357#issuecomment-7451629300)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂ran the full flow twice from scratch: deploy, gNMI, BGP up, teardown
+&nbsp;&nbsp;&nbsp;&nbsp;﹂now reports the real lookup error, with a regression test
 
 building<br>
 ﹂**[course-search](https://github.com/panyuti-ai/course-search)**: course planner for Feng Chia University · [fcu-coursesearch.com](https://fcu-coursesearch.com)<br>
