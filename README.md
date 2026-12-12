@@ -29,6 +29,10 @@ When the lesson is worth keeping, I turn it into a skill so the agent knows it n
 ## Now
 
 open source<br>
+﹂**Fix merged into [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)** · [#20824](https://github.com/kubernetes-sigs/kueue/pull/20824) <a href="https://github.com/kubernetes-sigs/kueue/pull/20824"><img src="assets/merged.svg" alt="Merged: pull request #20824" /></a>, backported to release-0.20 ([#21033](https://github.com/kubernetes-sigs/kueue/pull/21033)) and release-0.21 ([#21036](https://github.com/kubernetes-sigs/kueue/pull/21036))<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂a Workload with old invalid PodSet labels or annotations could not be evicted or deactivated, and stayed in Terminating after deletion<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cause: the webhook revalidated that metadata on every update, even when it had not changed<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂unit and integration tests fail without the fix and pass with it<br>
 ﹂**Fix merged into [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset)** · [#1429](https://github.com/kubernetes-sigs/jobset/pull/1429) <a href="https://github.com/kubernetes-sigs/jobset/pull/1429"><img src="assets/merged.svg" alt="Merged: pull request #1429" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂when a failure policy action failed, the controller panicked instead of returning the error<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a printf-style call to logr, which reads extra arguments as key/value pairs<br>
@@ -103,7 +107,7 @@ building<br>
   </tr>
   <tr>
     <td valign="top"><b>Languages</b></td>
-    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the JobSet, Kubernetes, containerlab and KNE fixes; Python</td>
+    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the Kueue, JobSet, Kubernetes, containerlab and KNE fixes; Python</td>
   </tr>
 </table>
 
