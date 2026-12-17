@@ -75,11 +75,6 @@ open source<br>
       <sub><em>Why does Claude's design always look the same?</em><br />Workflow and prompting rules for non-generic UI, slide and motion design.</sub><br />
       <img src="https://img.shields.io/static/v1?style=flat-square&label=claude&message=skill&labelColor=f5f0e6&color=e8401f" alt="Claude skill" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/panyuti-ai/course-search"><b>course-search</b></a><br />
-      <sub><em>Which course should I actually take?</em><br />逢甲選課助手. Search, planner and AI syllabus summaries, live at <a href="https://fcu-coursesearch.com">fcu-coursesearch.com</a>.</sub><br />
-      <img src="https://img.shields.io/static/v1?style=flat-square&label=web&message=live%20app&labelColor=f5f0e6&color=e8401f" alt="Live web app" />
-    </td>
   </tr>
 </table>
 
@@ -95,10 +90,6 @@ open source<br>
   <tr>
     <td valign="top"><b>I write</b></td>
     <td>my own skills, plugins and hooks, and work with MCP and LLM APIs (Anthropic, and OpenAI-compatible ones through OpenRouter)</td>
-  </tr>
-  <tr>
-    <td valign="top"><b>Credit</b></td>
-    <td>in course-search, Claude is credited as co-author on 56 commits and Codex on 12</td>
   </tr>
   <tr>
     <td valign="top"><b>Languages</b></td>
