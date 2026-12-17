@@ -13,7 +13,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <img src="assets/cover-light.svg" width="100%" alt="Yu-Ting Pan, software engineer in Taiwan. I learn by building, with AI agents.">
+  <img src="assets/cover-light.svg" width="100%" alt="Yu-Ting Pan, software engineer in Taiwan. Languages: Go, JavaScript, Python. Stack: Kubernetes, networking.">
 </picture>
 
 <p align="center"><sub><em>
