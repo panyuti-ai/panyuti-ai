@@ -29,26 +29,26 @@ When the lesson is worth keeping, I turn it into a skill so the agent knows it n
 ## Now
 
 open source<br>
-﹂**Fix merged into [osrg/gobgp](https://github.com/osrg/gobgp)** (★4k) · [37d7682](https://github.com/osrg/gobgp/commit/37d7682afa50ad4636d5002f88f9bb8205d7194b) <a href="https://github.com/osrg/gobgp/commit/37d7682afa50ad4636d5002f88f9bb8205d7194b"><img src="assets/merged.svg" alt="Merged: commit 37d7682" /></a>, applied to master by the maintainer from [#4010](https://github.com/osrg/gobgp/pull/4010)<br>
+﹂**Fix merged into [osrg/gobgp](https://github.com/osrg/gobgp)** (★4k) · [37d7682](https://github.com/osrg/gobgp/commit/37d7682afa50ad4636d5002f88f9bb8205d7194b) <a href="https://github.com/osrg/gobgp/commit/37d7682afa50ad4636d5002f88f9bb8205d7194b"><img align="absmiddle" src="assets/merged.svg" alt="Merged: commit 37d7682" /></a>, applied to master by the maintainer from [#4010](https://github.com/osrg/gobgp/pull/4010)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a VPN route from a VRF peer that sent only route targets went out with none, so no other PE imported it<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: an attribute set again after being deleted on the same path stayed marked as deleted<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂two tests fail without the fix and pass with it<br>
-﹂**Fix merged into [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)** · [#20824](https://github.com/kubernetes-sigs/kueue/pull/20824) <a href="https://github.com/kubernetes-sigs/kueue/pull/20824"><img src="assets/merged.svg" alt="Merged: pull request #20824" /></a>, backported to release-0.20 ([#21033](https://github.com/kubernetes-sigs/kueue/pull/21033)) and release-0.21 ([#21036](https://github.com/kubernetes-sigs/kueue/pull/21036))<br>
+﹂**Fix merged into [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)** (★3k) · [#20824](https://github.com/kubernetes-sigs/kueue/pull/20824) <a href="https://github.com/kubernetes-sigs/kueue/pull/20824"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #20824" /></a>, backported to release-0.20 ([#21033](https://github.com/kubernetes-sigs/kueue/pull/21033)) and release-0.21 ([#21036](https://github.com/kubernetes-sigs/kueue/pull/21036))<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a Workload with old invalid PodSet labels or annotations could not be evicted or deactivated, and stayed in Terminating after deletion<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: the webhook revalidated that metadata on every update, even when it had not changed<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂unit and integration tests fail without the fix and pass with it<br>
-﹂**Fix merged into [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset)** · [#1429](https://github.com/kubernetes-sigs/jobset/pull/1429) <a href="https://github.com/kubernetes-sigs/jobset/pull/1429"><img src="assets/merged.svg" alt="Merged: pull request #1429" /></a><br>
+﹂**Fix merged into [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset)** (★352) · [#1429](https://github.com/kubernetes-sigs/jobset/pull/1429) <a href="https://github.com/kubernetes-sigs/jobset/pull/1429"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #1429" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂when a failure policy action failed, the controller panicked instead of returning the error<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a printf-style call to logr, which reads extra arguments as key/value pairs<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a unit test with the development-mode logger fails without the fix and passes with it<br>
-﹂**Fix in review on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** · [#144732](https://github.com/kubernetes/kubernetes/pull/144732)<br>
+﹂**Fix in review on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** (★128k) · [#144732](https://github.com/kubernetes/kubernetes/pull/144732)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂PodNodeSelector answered a missing namespace with a 500 instead of a 404<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: every lookup error was replaced with "does not exist", so NotFound was never detected<br>
-﹂**Fix merged into [srl-labs/containerlab](https://github.com/srl-labs/containerlab)** (★3k) · [#3669](https://github.com/srl-labs/containerlab/pull/3669) <a href="https://github.com/srl-labs/containerlab/pull/3669"><img src="assets/merged.svg" alt="Merged: pull request #3669" /></a><br>
+﹂**Fix merged into [srl-labs/containerlab](https://github.com/srl-labs/containerlab)** (★3k) · [#3669](https://github.com/srl-labs/containerlab/pull/3669) <a href="https://github.com/srl-labs/containerlab/pull/3669"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #3669" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
-﹂**Fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** <a href="https://github.com/openconfig/kne/pulls?q=is%3Apr+author%3Apanyuti-ai+is%3Amerged"><img src="assets/merged-count-2.svg" alt="Merged pull requests: 2" /></a> · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
+﹂**Fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** (★261) <a href="https://github.com/openconfig/kne/pulls?q=is%3Apr+author%3Apanyuti-ai+is%3Amerged"><img align="absmiddle" src="assets/merged-count-2.svg" alt="Merged pull requests: 2" /></a> · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂#829: a failed health-check watch blamed the wrong object type; it now returns the real cause<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂#830: `kne delete` blamed a missing topology when the API server was down; it now reports the real error<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂both shipped with tests; #829 was approved and merged the same day
