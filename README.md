@@ -52,11 +52,6 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂`kne delete` blamed a missing topology when the API server was down<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂now reports the real lookup error, with a regression test
 
-building<br>
-﹂**[course-search](https://github.com/panyuti-ai/course-search)**: course planner for Feng Chia University · [fcu-coursesearch.com](https://fcu-coursesearch.com)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂3,570 sections, a syllabus crawler, AI summaries<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂85 merged pull requests since April 2026
-
 ---
 
 ## Tools I built
