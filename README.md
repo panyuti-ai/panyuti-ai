@@ -48,13 +48,10 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
-﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img src="assets/merged.svg" alt="Merged: pull request #829" /></a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂a failed health-check watch always blamed the wrong object type<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂now returns the real cause, still checkable with `errors.Is`, and stops its watches<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂6 new test cases, approved and merged the same day<br>
-﹂**Fix merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#830](https://github.com/openconfig/kne/pull/830) for [#828](https://github.com/openconfig/kne/issues/828) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂`kne delete` blamed a missing topology when the API server was down<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂now reports the real lookup error, with a regression test
+﹂**Two fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂#829: a failed health-check watch blamed the wrong object type; it now returns the real cause<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂#830: `kne delete` blamed a missing topology when the API server was down; it now reports the real error<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂both shipped with tests; #829 was approved and merged the same day
 
 ---
 
