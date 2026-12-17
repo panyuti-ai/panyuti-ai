@@ -7,7 +7,7 @@
   - No star badges, streak stats or view counts unless they help a reader decide something.
   - Colors come from the cover: #f5f0e6 paper for badge labels (shields switches to dark text on it), #e8401f accent. The accent only marks a tool's kind.
   - One exception: #8250df, GitHub's merged purple, marks a merged pull request in Now and means nothing else. In-review items get no badge.
-    The badge is assets/merged.svg; its logo is the Octicons git-merge icon (MIT License, (c) GitHub, Inc.), the same one panyuti-ai.github.io uses.
+    The badge is assets/merged.svg. When one repo has more than one merged fix, assets/merged-count-N.svg, a tally counter, shows how many; its logo is the Octicons git-merge icon (MIT License, (c) GitHub, Inc.), the same one panyuti-ai.github.io uses.
   - Pin the 4 to 6 repos you most want people to see. GitHub shows pins as cards right below this README.
 -->
 
@@ -48,7 +48,7 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
-﹂**Two fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
+﹂**Fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** <a href="https://github.com/openconfig/kne/pulls?q=is%3Apr+author%3Apanyuti-ai+is%3Amerged"><img src="assets/merged-count-2.svg" alt="Merged pull requests: 2" /></a> · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂#829: a failed health-check watch blamed the wrong object type; it now returns the real cause<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂#830: `kne delete` blamed a missing topology when the API server was down; it now reports the real error<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂both shipped with tests; #829 was approved and merged the same day
