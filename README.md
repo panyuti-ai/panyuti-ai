@@ -93,7 +93,7 @@ open source<br>
   </tr>
   <tr>
     <td valign="top"><b>Languages</b></td>
-    <td>mostly JavaScript (Node.js, Express, PostgreSQL); Go, as in the Kueue, JobSet, Kubernetes, containerlab and KNE fixes; Python</td>
+    <td>Go, as in the Kueue, JobSet, Kubernetes, containerlab and KNE fixes; JavaScript (Node.js, Express, PostgreSQL); Python</td>
   </tr>
 </table>
 
