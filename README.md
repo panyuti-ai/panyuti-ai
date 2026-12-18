@@ -100,6 +100,10 @@ open source<br>
     <td valign="top"><b>Languages</b></td>
     <td>Go, as in the Kueue, JobSet, Kubernetes, containerlab, KNE, GoBGP and orb-agent fixes; JavaScript (Node.js, Express, PostgreSQL); Python</td>
   </tr>
+  <tr>
+    <td valign="top"><b>Certified</b></td>
+    <td>Google Cloud on Coursera, December 2026: <a href="https://coursera.org/verify/specialization/YJT2PAKYDBRK">AI Infrastructure</a> · <a href="https://coursera.org/verify/specialization/XLO0JYTLBAC4">AI Infrastructure: Deployment, Networking, and Storage</a> · <a href="https://coursera.org/verify/specialization/3L1XK2Q4ICVG">Architecting with Google Kubernetes Engine</a></td>
+  </tr>
 </table>
 
 ---
