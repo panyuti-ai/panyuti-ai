@@ -29,6 +29,10 @@ When the lesson is worth keeping, I turn it into a skill so the agent knows it n
 ## Now
 
 open source<br>
+﹂**Fix merged into [netboxlabs/orb-agent](https://github.com/netboxlabs/orb-agent)** (★112) · [#919](https://github.com/netboxlabs/orb-agent/pull/919) <a href="https://github.com/netboxlabs/orb-agent/pull/919"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #919" /></a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂gNMI discovery sent a device's asset tag, the first field NetBox's Diode matches devices on, but left it off the copy of the device inside its primary IP<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cause: the asset tag was set only after that copy was made<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂a test fails without the fix and passes with it; merged within a day<br>
 ﹂**Fix merged into [osrg/gobgp](https://github.com/osrg/gobgp)** (★4k) · [37d7682](https://github.com/osrg/gobgp/commit/37d7682afa50ad4636d5002f88f9bb8205d7194b) <a href="https://github.com/osrg/gobgp/commit/37d7682afa50ad4636d5002f88f9bb8205d7194b"><img align="absmiddle" src="assets/merged.svg" alt="Merged: commit 37d7682" /></a>, applied to master by the maintainer from [#4010](https://github.com/osrg/gobgp/pull/4010)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a VPN route from a VRF peer that sent only route targets went out with none, so no other PE imported it<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: an attribute set again after being deleted on the same path stayed marked as deleted<br>
@@ -94,7 +98,7 @@ open source<br>
   </tr>
   <tr>
     <td valign="top"><b>Languages</b></td>
-    <td>Go, as in the Kueue, JobSet, Kubernetes, containerlab, KNE and GoBGP fixes; JavaScript (Node.js, Express, PostgreSQL); Python</td>
+    <td>Go, as in the Kueue, JobSet, Kubernetes, containerlab, KNE, GoBGP and orb-agent fixes; JavaScript (Node.js, Express, PostgreSQL); Python</td>
   </tr>
 </table>
 
