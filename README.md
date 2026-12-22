@@ -52,10 +52,10 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cancelling a deploy could leave the cleanup hanging forever<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a send to delete workers that had already stopped<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂shipped with a regression test, merged the same day<br>
-﹂**Fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** (★261) <a href="https://github.com/openconfig/kne/pulls?q=is%3Apr+author%3Apanyuti-ai+is%3Amerged"><img align="absmiddle" src="assets/merged-count-2.svg" alt="Merged pull requests: 2" /></a> · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #830" /></a><br>
+﹂**Fixes merged into [openconfig/kne](https://github.com/openconfig/kne)** (★261) <a href="https://github.com/openconfig/kne/pulls?q=is%3Apr+author%3Apanyuti-ai+is%3Amerged"><img align="absmiddle" src="assets/merged-count-3.svg" alt="Merged pull requests: 3" /></a> · [#829](https://github.com/openconfig/kne/pull/829) <a href="https://github.com/openconfig/kne/pull/829"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #829" /></a> · [#830](https://github.com/openconfig/kne/pull/830) <a href="https://github.com/openconfig/kne/pull/830"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #830" /></a> · [#837](https://github.com/openconfig/kne/pull/837) <a href="https://github.com/openconfig/kne/pull/837"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #837" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂#829: a failed health-check watch blamed the wrong object type; it now returns the real cause<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂#830: `kne delete` blamed a missing topology when the API server was down; it now reports the real error<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂both shipped with tests; #829 was approved and merged the same day
+&nbsp;&nbsp;&nbsp;&nbsp;﹂#837: `kne deploy` with Google Artifact Registry failed on multi-node kind clusters; it now reads the node list line by line, not split on spaces
 
 ---
 
