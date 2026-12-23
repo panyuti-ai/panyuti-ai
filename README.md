@@ -29,7 +29,11 @@ When the lesson is worth keeping, I turn it into a skill so the agent knows it n
 ## Now
 
 open source<br>
-﹂**Fix merged into [netboxlabs/orb-agent](https://github.com/netboxlabs/orb-agent)** (★112) · [#919](https://github.com/netboxlabs/orb-agent/pull/919) <a href="https://github.com/netboxlabs/orb-agent/pull/919"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #919" /></a><br>
+﹂**Fix merged into [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** (★128k) · [#145202](https://github.com/kubernetes/kubernetes/pull/145202) <a href="https://github.com/kubernetes/kubernetes/pull/145202"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #145202" /></a>, planned for v1.39<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂`kubeadm init` gave up on a healthy kubelet after 4 minutes when `--patches` had moved its health check<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂cause: the patch reached the kubelet's config file, but kubeadm kept checking the old address and port<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂a new unit test covers the patched address and port; merged within three days<br>
+﹂**Fix merged into [netboxlabs/orb-agent](https://github.com/netboxlabs/orb-agent)** (★113) · [#919](https://github.com/netboxlabs/orb-agent/pull/919) <a href="https://github.com/netboxlabs/orb-agent/pull/919"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #919" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂gNMI discovery sent a device's asset tag, the first field NetBox's Diode matches devices on, but left it off the copy of the device inside its primary IP<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: the asset tag was set only after that copy was made<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a test fails without the fix and passes with it; merged within a day<br>
@@ -41,7 +45,7 @@ open source<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a Workload with old invalid PodSet labels or annotations could not be evicted or deactivated, and stayed in Terminating after deletion<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: the webhook revalidated that metadata on every update, even when it had not changed<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂unit and integration tests fail without the fix and pass with it<br>
-﹂**Fix merged into [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset)** (★352) · [#1429](https://github.com/kubernetes-sigs/jobset/pull/1429) <a href="https://github.com/kubernetes-sigs/jobset/pull/1429"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #1429" /></a><br>
+﹂**Fix merged into [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset)** (★353) · [#1429](https://github.com/kubernetes-sigs/jobset/pull/1429) <a href="https://github.com/kubernetes-sigs/jobset/pull/1429"><img align="absmiddle" src="assets/merged.svg" alt="Merged: pull request #1429" /></a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂when a failure policy action failed, the controller panicked instead of returning the error<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂cause: a printf-style call to logr, which reads extra arguments as key/value pairs<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a unit test with the development-mode logger fails without the fix and passes with it<br>
