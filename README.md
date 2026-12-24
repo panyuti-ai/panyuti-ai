@@ -4,6 +4,7 @@
   How this page stays short as things pile up:
   - Cover: the real view from the desk on that site, day in GitHub's light mode, night in its dark mode. Keep the order of the <source> lines:
     for people with a fixed dark theme GitHub takes the first dark one, whatever the width.
+    Keep the <p> line above it too: without it GitHub cuts the cover apart at the first <source>, and everybody gets the day.
   - Open source: never more than nine cards, so this page keeps its length however many fixes get merged.
     One card per fix, the biggest project first, three in a row, linked to its write-up. The picture is the lamp of that fix.
     When a tenth fix is merged, one card leaves, first from the project that has the most. The sentence above still counts every fix,
@@ -19,12 +20,14 @@
   - Pin the 4 to 6 repos you most want people to see. GitHub shows pins as cards right below this README.
 -->
 
+<p>
 <a href="https://panyuti-ai.github.io" title="Day in light mode, night in dark mode"><picture>
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/cover-night.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-night-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/cover-day-phone.svg">
   <img src="assets/cover-day.svg" width="100%" alt="Yu-Ting Pan, software engineer in Taiwan. A desk at a round window on the Moon, with a laptop and a small robot. Outside: the Earth, the Milky Way and a path of lamps.">
 </picture></a>
+</p>
 
 <p align="center">
 <b>Go&nbsp;·&nbsp;JavaScript&nbsp;·&nbsp;Python · Kubernetes&nbsp;·&nbsp;networking</b><br>
